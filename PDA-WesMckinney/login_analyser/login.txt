@@ -1,0 +1,3 @@
+[2025-10-18 14:23:01] ERROR User123 failed to login
+[2025-10-18 14:25:42] WARNING User456 attempted access
+[2025-10-18 15:01:10] INFO User789 logged out
